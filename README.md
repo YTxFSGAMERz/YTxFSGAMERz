@@ -2,7 +2,7 @@
   <!-- Custom Neon Animated SVG matching the user's Portfolio Theme -->
   <img src="assets/animated-header.svg" alt="Animated Neon Header" width="100%" />
 
-  <h1>Farhan Shaikh (Farhan) 👋</h1>
+  <h1>Farhan Shaikh 👋</h1>
   <h3>AI &amp; Cybersecurity Systems Architect | NASA Space Apps '26 Global Finalist | SIH '26 Lead 🚀</h3>
   
   <p>
